@@ -104,5 +104,4 @@ In the dashboard, open **Threat Hunting** and filter `rule.groups: ransim`.
 python -m unittest discover tests
 ```
 
-## Report
-Complete [reports/incident-report.md](reports/incident-report.md) and add screenshots to `docs/`.
+
