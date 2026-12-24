@@ -1,0 +1,14 @@
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="ransim-process" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Image condition="contains">python</Image>
+      </ProcessCreate>
+    </RuleGroup>
+    <RuleGroup name="ransim-files" groupRelation="or">
+      <FileCreate onmatch="include">
+        <TargetFilename condition="contains">ransim_sandbox</TargetFilename>
+      </FileCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>
